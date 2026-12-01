@@ -1,0 +1,89 @@
+\begin{thebibliography}{11}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Yao et~al.(2024)Yao, Shinn, Razavi, and Narasimhan]{yao2024tau}
+Shunyu Yao, Noah Shinn, Pedram Razavi, and Karthik Narasimhan.
+\newblock $\tau$-bench: A benchmark for tool-agent-user interaction in
+  real-world domains.
+\newblock arXiv:2406.12045, 2024.
+
+\bibitem[Butt et~al.(2025{\natexlab{a}})Butt, Varanasi, and
+  Neumann]{butt2025romanir}
+Muhammad Umer~Tariq Butt, Stalin Varanasi, and Guenter Neumann.
+\newblock {Roman Urdu} as a low-resource language: Building the first {IR}
+  dataset and baseline.
+\newblock In \emph{Proceedings of the First Workshop on Advancing {NLP} for
+  Low-Resource Languages}, pages 82--87, 2025{\natexlab{a}}.
+\newblock URL \url{https://aclanthology.org/2025.lowresnlp-1.9/}.
+
+\bibitem[Butt et~al.(2025{\natexlab{b}})Butt, Varanasi, and
+  Neumann]{butt2025transliteration}
+Umer Butt, Stalin Varanasi, and G{\"u}nter Neumann.
+\newblock Low-resource transliteration for {Roman-Urdu} and {Urdu} using
+  transformer-based models.
+\newblock In \emph{Proceedings of the Eighth Workshop on Technologies for
+  Machine Translation of Low-Resource Languages (LoResMT 2025)}, pages
+  144--153, 2025{\natexlab{b}}.
+\newblock \doi{10.18653/v1/2025.loresmt-1.13}.
+
+\bibitem[Khanuja et~al.(2020)Khanuja, Dandapat, Srinivasan, Sitaram, and
+  Choudhury]{khanuja2020gluecos}
+Simran Khanuja, Sandipan Dandapat, Anirudh Srinivasan, Sunayana Sitaram, and
+  Monojit Choudhury.
+\newblock {GLUECoS}: An evaluation benchmark for code-switched {NLP}.
+\newblock In \emph{Proceedings of the 58th Annual Meeting of the Association
+  for Computational Linguistics}, 2020.
+\newblock \doi{10.18653/v1/2020.acl-main.329}.
+
+\bibitem[Hussain(2026)]{hussain2026romanurdu}
+Muzammal Hussain.
+\newblock {Roman Urdu ReAct} benchmark: clinic questions in {English} and
+  {Roman Urdu} for small local agents.
+\newblock Software. Zenodo, 2026.
+
+\bibitem[Qin et~al.(2024)Qin, Liang, Ye, Zhu, Yan, Lu, Lin, Cong, Tang, Qian,
+  Zhao, Hong, Tian, Xie, Zhou, Gerstein, Li, Liu, and Sun]{qin2024toolllm}
+Yujia Qin, Shihao Liang, Yining Ye, Kunlun Zhu, Lan Yan, Yaxi Lu, Yankai Lin,
+  Xin Cong, Xiangru Tang, Bill Qian, Sihan Zhao, Lauren Hong, Runchu Tian,
+  Ruobing Xie, Jie Zhou, Mark Gerstein, Dahai Li, Zhiyuan Liu, and Maosong Sun.
+\newblock {ToolLLM}: Facilitating large language models to master 16000+
+  real-world {APIs}.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2024.
+
+\bibitem[Patil et~al.(2025)Patil, Mao, Yan, Ji, Suresh, Stoica, and
+  Gonzalez]{patil2025bfcl}
+Shishir~G. Patil, Huanzhi Mao, Fanjia Yan, Charlie Cheng-Jie Ji, Vishnu Suresh,
+  Ion Stoica, and Joseph~E. Gonzalez.
+\newblock The {Berkeley} function calling leaderboard ({BFCL}): From tool use
+  to agentic evaluation of large language models.
+\newblock In \emph{Proceedings of the 42nd International Conference on Machine
+  Learning}, volume 267 of \emph{PMLR}, pages 48371--48392, 2025.
+
+\bibitem[Hussain and Khalid(2026)]{hussain2026splitting}
+Muzammal Hussain and Maryam Khalid.
+\newblock {When Splitting Hurts: Task Decomposition for Small Local LLMs
+  Filling Clinic Forms in English and Roman Urdu}.
+\newblock Zenodo, 2026.
+\newblock URL \url{https://doi.org/10.5281/zenodo.24167596}.
+
+\bibitem[{Qwen Team}(2024)]{qwen2025qwen25}
+{Qwen Team}.
+\newblock Qwen2.5 technical report.
+\newblock arXiv:2412.15115, 2024.
+
+\bibitem[Grattafiori et~al.(2024)]{grattafiori2024llama3}
+Aaron Grattafiori et~al.
+\newblock The {Llama} 3 herd of models.
+\newblock arXiv:2407.21783, 2024.
+
+\bibitem[Efron and Tibshirani(1993)]{efron1993bootstrap}
+Bradley Efron and Robert~J. Tibshirani.
+\newblock \emph{An Introduction to the Bootstrap}.
+\newblock Chapman \& Hall, 1993.
+
+\end{thebibliography}
