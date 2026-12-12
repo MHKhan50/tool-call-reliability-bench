@@ -17,6 +17,12 @@ An agent that books the right appointment four times out of five is not safe to 
 
 67 of the 73 failed calls (91.8%) were valid against the tool schema: the format was right and a value was wrong, mostly times, amounts and numbers written as words in Roman Urdu.
 
+![pass^k by model](tool-call-reliability-paper/figures/fig_passk.png)
+
+![Failures by task](tool-call-reliability-paper/figures/fig_fail_tasks.png)
+
+![Self-correction](tool-call-self-correction/results/self_correction.png)
+
 ## Layout
 
 | Folder | What it is |
