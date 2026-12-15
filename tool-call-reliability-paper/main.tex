@@ -200,7 +200,15 @@ others, and \code{qwen2.5:3b} produced 2.5 distinct outputs per task on average.
 failures \emph{systematic}: \code{llama3.1:8b} got 4 of the 8 Roman Urdu tasks wrong in all five samples (the
 appointment time, the pulse, the refund amount and the cancellation reason), and \code{qwen2.5:3b} got 3 wrong in
 all five. For those tasks, retrying with a new random seed would not have helped; the model consistently read the
-request the wrong way.
+request the wrong way. Figure~\ref{fig:outcomes} shows the split for every setting.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.92\linewidth]{figures/fig_outcomes.pdf}
+  \caption{Tasks right in all five attempts, in some, or in none, by model, language and condition (values of
+  Table~\ref{tab:passk}). Yellow (some) is intermittent failure; red (none) is systematic failure.}
+  \label{fig:outcomes}
+\end{figure}
 
 \subsection{Which values break}
 
