@@ -61,3 +61,11 @@ See [`CITATION.cff`](CITATION.cff). Code is released under the MIT licence.
 ## Data licence
 
 Data: CC BY 4.0 ([`DATA_LICENSE.txt`](DATA_LICENSE.txt)); the same licence is used on the Kaggle dataset. Code: MIT.
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
+
+**Maryam Khalid**
