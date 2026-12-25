@@ -1,6 +1,7 @@
 # Tool-Call Reliability Bench
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24339821.svg)](https://doi.org/10.5281/zenodo.24339821)
+[![tests](https://github.com/MHKhan50/tool-call-reliability-bench/actions/workflows/tests.yml/badge.svg)](https://github.com/MHKhan50/tool-call-reliability-bench/actions/workflows/tests.yml)
 
 An agent that books the right appointment four times out of five is not safe to leave unattended. This repository measures **pass^k**, the chance that all k attempts at the same task are correct, for small open-weight models run locally on eight physiotherapy-clinic tool calls requested in **English** and in **Roman Urdu**.
 
