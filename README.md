@@ -42,6 +42,15 @@ cd tool-call-consistency && python3 -m pytest -q
 
 All requests are invented. No patient data were used.
 
+## Limitations
+
+- Eight tasks is a pilot: one task is 12.5 percentage points, and the bootstrap intervals are wide.
+- The requests and rewordings were written by the author and are not a sample of real clinic messages; other Roman Urdu spellings may behave differently.
+- Each call is a single turn, whereas τ-bench scores full conversations.
+- Scoring is exact match after light normalisation, so a correct paraphrase of a free-text field counts as wrong.
+- Ollama seeds make runs repeatable on one machine but not necessarily across versions or hardware. The validator pilot used one model and 16 calls.
+- One physiotherapist, a co-author, reviewed the requests and rewordings after the runs; a wider panel of clinic staff may judge them differently.
+
 ## Citation
 
 ```bibtex
