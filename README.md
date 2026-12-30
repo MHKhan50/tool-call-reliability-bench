@@ -51,6 +51,11 @@ All requests are invented. No patient data were used.
 - Ollama seeds make runs repeatable on one machine but not necessarily across versions or hardware. The validator pilot used one model and 16 calls.
 - One physiotherapist, a co-author, reviewed the requests and rewordings after the runs; a wider panel of clinic staff may judge them differently.
 
+## Datasets, models and demos
+
+- Dataset (Kaggle): <https://www.kaggle.com/datasets/muzammalhussain11/roman-urdu-clinic-tool-calls-llm-pilot>
+- Dataset (Hugging Face): <https://huggingface.co/datasets/MHkhan50/roman-urdu-clinic-tool-calls>
+
 ## Citation
 
 ```bibtex
